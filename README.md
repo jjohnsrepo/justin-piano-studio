@@ -2,15 +2,15 @@
 
 A responsive, static website for a piano studio in Buena Vista, Virginia. Plain HTML, CSS, and JavaScript; no dependencies or server required.
 
-## Preview and build
+## Preview
 
-Run `npm run dev` and visit http://127.0.0.1:5173. Run `npm run build` to copy the website and assets into `dist/` for deployment. Any static host can serve that directory.
+Open `index.html`, or run `python3 -m http.server 5173` from this folder and visit http://localhost:5173. There is no install or build step.
 
 ## Edit the site
 
 - Content and prices: `index.html`.
 - Styling: `styles.css`. The black-and-white piano illustration uses CSS.
-- Headshot: add `assets/headshot.jpg`, then replace the `.portrait-placeholder` div in `index.html` with the image tag shown in the adjacent HTML comment. The existing CSS sizes and crops it and applies grayscale.
+- Headshot: `assets/headshot.jpeg`. CSS crops it to fit the layout and displays it in grayscale.
 - Policy: `assets/studio-policy.pdf` is an unchanged copy of the supplied policy. Replace it with the same filename to update all download links. Update the displayed file size when replacing it.
 
 ## Inquiries
@@ -23,4 +23,6 @@ Font files load from Google Fonts; local serif and sans-serif fallbacks work if 
 
 ## Hosting
 
-The Sites project identity and static directory are in `.openai/hosting.json`. `dist/` is generated. No database is required. A real production submission was deliberately not sent during automated verification; submit one yourself to confirm your Formspree account’s destination and activation status before advertising the link.
+Publish this folder as the root of your GitHub Pages site. All asset links are relative, so it also works at a repository subpath. No hosting configuration, generated files, dependencies, or database are required.
+
+Send one test inquiry after publishing to confirm delivery through your Formspree account.

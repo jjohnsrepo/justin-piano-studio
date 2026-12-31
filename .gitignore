@@ -1,5 +1,1 @@
-node_modules/
-.sites-runtime/
-outputs/
 .DS_Store
-dist/
