@@ -101,6 +101,10 @@ p+p {
 }
 
 .brand-mark {
+  /* Keep the black-and-white keys legible in Safari's Adaptive Dark Mode. */
+  color-scheme:light only;
+  color:var(--ink);
+  background:var(--paper);
   width:33px;
   height:33px;
 }
@@ -213,6 +217,8 @@ h2 {
 }
 
 .hero-art {
+  /* Preserve the piano's colors when Safari applies Adaptive Dark Mode. */
+  color-scheme:light only;
   height:505px;
   position:relative;
   overflow:hidden;
